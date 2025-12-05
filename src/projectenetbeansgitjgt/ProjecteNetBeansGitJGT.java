@@ -5,7 +5,7 @@
 package projectenetbeansgitjgt;
 
 /**
- *
+ * mofidiczcion desde el ide para 2º commits
  * @author jesus
  */
 public class ProjecteNetBeansGitJGT {
@@ -16,5 +16,4 @@ public class ProjecteNetBeansGitJGT {
     public static void main(String[] args) {
         // TODO code application logic here
     }
-    
 }
