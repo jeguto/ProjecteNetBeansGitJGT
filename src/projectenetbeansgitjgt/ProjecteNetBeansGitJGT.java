@@ -5,7 +5,7 @@
 package projectenetbeansgitjgt;
 
 /**
- * mofidiczcion desde el ide para 2º commits
+ * mofidificacion desde el ide para 2º commit
  * @author jesus
  */
 public class ProjecteNetBeansGitJGT {
